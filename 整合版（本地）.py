@@ -20,9 +20,15 @@ warnings.filterwarnings('ignore')
 
 
 # ==================== 配置 ====================
+import os
+
+# 项目根目录（脚本所在目录）
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+
 class Config:
-    # 使用本地模型（绝对路径）
-    LOCAL_MODEL_PATH = r'E:\bert\pretrained_models\bert-base-chinese'
+    # 使用本地模型（相对项目根目录）
+    LOCAL_MODEL_PATH = os.path.join(BASE_DIR, 'pretrained_models', 'bert-base-chinese')
 
     # 固定设置为10个类别
     NUM_LABELS = 10  # 固定为10个类别
@@ -69,8 +75,8 @@ class Config:
         return all_good
 
     # 其他配置
-    DATA_PATH = r'E:\bert\data.csv'
-    SAVE_PATH = r'E:\bert\bert_sentiment_model_10class'
+    DATA_PATH = os.path.join(BASE_DIR, 'data.csv')
+    SAVE_PATH = os.path.join(BASE_DIR, 'bert_sentiment_model_10class')
     BATCH_SIZE = 8  # 如果内存不足，可以减小批大小
     MAX_LENGTH = 128
     EPOCHS = 3
@@ -686,7 +692,7 @@ if __name__ == "__main__":
     print("=" * 60)
 
     # 加载训练好的模型和 tokenizer
-    MODEL_PATH = r'E:\bert\bert_sentiment_model_10class'
+    MODEL_PATH = os.path.join(BASE_DIR, 'bert_sentiment_model_10class')
     if not os.path.exists(MODEL_PATH):
         print(f"错误：模型保存失败，找不到 {MODEL_PATH}")
         exit(1)
