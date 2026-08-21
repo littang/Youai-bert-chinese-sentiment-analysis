@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# 模型权重文件（体积过大，不适合上传 Git）
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# 下载的预训练模型（可从 HF 重新下载）
+pretrained_models/
+
+# 压缩包
+*.rar
+*.zip
+*.7z
+*.tar
+*.gz
+
+# 训练生成的模型目录（仅保留权重，配置文件会保留）
+bert_sentiment_model_10class/
+1bert_sentiment_model_10class/
+bert_sentiment_model/
+
+# 生成的分析报告 / 可视化图表
+*.xlsx
+*.docx
+*.png
+*.html
+
+# 截图与废稿
+屏幕截图*
+废稿图片/
