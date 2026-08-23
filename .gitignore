@@ -35,6 +35,10 @@ bert_sentiment_model/
 *.png
 *.html
 
+# 但保留 README 所需的展示图片
+!assets/
+!assets/*.png
+
 # 截图与废稿
 屏幕截图*
 废稿图片/
