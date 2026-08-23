@@ -131,9 +131,7 @@ print(f"情感类别 ID: {pred}")
 
 ![情感分布饼图](assets/pie_chart.png)
 
-### 正面评论词云图
 
-![正面评论词云图](assets/wordcloud.png)
 
 > 完整交互式报告见 `情感分布饼图.html`（可生成），Excel 报告含预测结果、置信度及低置信度复核工作表。
 
